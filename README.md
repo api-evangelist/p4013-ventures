@@ -64,5 +64,112 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Municipal Bid Index & Siting API is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://p4013.ventures/
+The Municipal Bid Index & Siting API provides access to comprehensive data on municipal procurement opportunities, project bids, and site locations across the United States. Users can query bid listings, retrieve detailed project specifications, and integrate siting information into their applications to support transparency, market analysis, and strategic planning for public sector projects. The API aims to streamline access to public procurement data, fostering better-informed decisions for businesses, researchers, and civic tech initiatives.
+
+**Areas:** Company · Bids · Procurement · Siting · US · Transparency
+
+## Municipal Bid Index & Siting API on APIs.io
+
+Everything profiled for Municipal Bid Index & Siting API is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/p4013-ventures/](https://apis.io/providers/p4013-ventures/)** — or go straight to one of the APIs or properties below.
+
+### APIs (6)
+
+- [Municipal Bid Index & Siting API Benchmarks API](https://apis.io/apis/p4013-ventures/p4013-ventures-benchmarks-api/) — The Benchmarks API from Municipal Bid Index & Siting API, for benchmarks.
+- [Municipal Bid Index & Siting API Bids API](https://apis.io/apis/p4013-ventures/p4013-ventures-bids-api/) — The Bids API from Municipal Bid Index & Siting API, for bids.
+- [Municipal Bid Index & Siting API Health API](https://apis.io/apis/p4013-ventures/p4013-ventures-health-api/) — The Health API from Municipal Bid Index & Siting API, for health.
+- [Municipal Bid Index & Siting API Jurisdictions API](https://apis.io/apis/p4013-ventures/p4013-ventures-jurisdictions-api/) — The Jurisdictions API from Municipal Bid Index & Siting API, for jurisdictions.
+- [Municipal Bid Index & Siting API Sample API](https://apis.io/apis/p4013-ventures/p4013-ventures-sample-api/) — The Sample API from Municipal Bid Index & Siting API, for sample.
+- [Municipal Bid Index & Siting API Siting API](https://apis.io/apis/p4013-ventures/p4013-ventures-siting-api/) — The Siting API from Municipal Bid Index & Siting API, for siting.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Municipal Bid Index & Siting API Agentic Access](https://apis.io/agentic-access/p4013-ventures/p4013-ventures-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Municipal Bid Index & Siting API API Rules](https://apis.io/rules/p4013-ventures/p4013-ventures-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Municipal Bid Index & Siting API Authentication](https://apis.io/security/p4013-ventures/p4013-ventures-authentication/)
+- [Municipal Bid Index & Siting API Domain Security](https://apis.io/security/p4013-ventures/p4013-ventures-domain-security/)
+- [Municipal Bid Index & Siting API Vulnerability Disclosure](https://apis.io/security/p4013-ventures/p4013-ventures-vulnerability-disclosure/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://p4013.ventures/)
+- [Security](https://p4013.ventures/terms)
+- [Terms of service](https://p4013.ventures/terms)
+- [Privacy policy](https://p4013.ventures/privacy)
+
+## API Evangelist rating
+
+**Kin Score 37.0** — thin · rubric 0.30.0 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 78.3 |
+| Contract quality | 48.0 |
+| Contract governance | 65.5 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 11.9 |
+| Access clarity | 17.0 |
+
+**Agent readiness 33.0** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/p4013-ventures/](https://apis.io/providers/p4013-ventures/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Municipal Bid Index & Siting API: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/p4013-ventures/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
